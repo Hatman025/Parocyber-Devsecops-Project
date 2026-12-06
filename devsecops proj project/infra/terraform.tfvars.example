@@ -1,0 +1,5 @@
+# Copy to terraform.tfvars (git-ignored) and fill in.
+github_repo = "YOUR_GITHUB_USERNAME/parcelpoint"
+region      = "us-east-1"
+# Only if your account's Lambda concurrency limit is 1000 (check Service Quotas):
+# reserved_concurrency = 5
